@@ -13,6 +13,7 @@ Synthèse : signaux de pattern, intervalles, *bit manipulation*
 
 Bloc : Paradigmes et synthèse
 
+[Syllabus](syllabus_seance_14.html)
 [Quiz](quiz_seance_14.html)
 [Exercices](exercices_seance_14.html)
 

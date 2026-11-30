@@ -13,6 +13,7 @@ footer: "[Accueil](../../index.html)"
 
 Bloc : Arbres et *heaps*
 
+[Syllabus](syllabus_seance_08.html)
 [Quiz](quiz_seance_08.html)
 [Exercices](exercices_seance_08.html)
 

@@ -13,6 +13,7 @@ footer: "[Accueil](../../index.html)"
 
 Bloc : Structures linéaires et patterns
 
+[Syllabus](syllabus_seance_03.html)
 [Quiz](quiz_seance_03.html)
 [Exercices](exercices_seance_03.html)
 

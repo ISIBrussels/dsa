@@ -13,6 +13,7 @@ footer: "[Accueil](../../index.html)"
 
 Bloc : Paradigmes et synthèse
 
+[Syllabus](syllabus_seance_12.html)
 [Quiz](quiz_seance_12.html)
 [Exercices](exercices_seance_12.html)
 
