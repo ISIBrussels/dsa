@@ -13,6 +13,7 @@ Récursivité et *divide and conquer*
 
 Bloc : Fondations
 
+[Syllabus](syllabus_seance_02.html)
 [Quiz](quiz_seance_02.html)
 [Exercices](exercices_seance_02.html)
 

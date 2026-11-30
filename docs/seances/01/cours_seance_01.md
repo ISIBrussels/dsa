@@ -13,6 +13,7 @@ Complexité, tableaux et *hash*
 
 Bloc : Fondations
 
+[Syllabus](syllabus_seance_01.html)
 [Quiz](quiz_seance_01.html)
 [Exercices](exercices_seance_01.html)
 

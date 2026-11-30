@@ -13,6 +13,7 @@ Représentations et parcours de graphes
 
 Bloc : Graphes
 
+[Syllabus](syllabus_seance_09.html)
 [Quiz](quiz_seance_09.html)
 [Exercices](exercices_seance_09.html)
 

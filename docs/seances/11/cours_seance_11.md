@@ -13,6 +13,7 @@ footer: "[Accueil](../../index.html)"
 
 Bloc : Graphes
 
+[Syllabus](syllabus_seance_11.html)
 [Quiz](quiz_seance_11.html)
 [Exercices](exercices_seance_11.html)
 
