@@ -1,5 +1,5 @@
 /*
- * ISIB pages.css — landing + pages plates (exercices / syllabus).
+ * ISIB pages.css — landing + pages plates (syllabus).
  * Tokens canoniques partagés entre les dépôts GitHub Pages ISIB.
  */
 
@@ -242,7 +242,7 @@ pre code {
 }
 
 /* -------------------------------------------------------------------------- */
-/* Pages plates (exercices / syllabus)                                        */
+/* Pages plates (syllabus)                                                    */
 /* -------------------------------------------------------------------------- */
 
 .page-flat table {

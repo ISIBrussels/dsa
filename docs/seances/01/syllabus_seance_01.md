@@ -3,18 +3,17 @@
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>
   <a href="cours_seance_01.html">Slides</a>
-  <a href="quiz_seance_01.html">Quiz</a>
-  <a href="exercices_seance_01.html">Exercices</a>
 </nav>
 
 ## Plan du jour
 
 1. Pourquoi un programme peut être « trop lent »
 2. Mesurer le coût : temps et mémoire
-3. Premiers outils : notations, boucles, listes Python
-4. Dictionnaires et ensembles (`dict`, `set`)
-5. Une méthode pour attaquer un exercice
-6. Démo, puis exercices
+3. Notations, boucles, listes Python
+4. Premier exo juste après les boucles
+5. Dictionnaires et ensembles (`dict`, `set`)
+6. Exos *hash*, puis la méthode en 7 étapes
+7. Démo *Two Sum*, puis le reste de la banque de séance
 
 On introduit les termes **au fur et à mesure**.
 
@@ -27,6 +26,14 @@ On introduit les termes **au fur et à mesure**.
 - savoir ce que coûtent `append`, `pop(0)`, `x in list`
 - utiliser un `dict` / `set` pour éviter de tout recalculer
 - suivre une **démarche en 7 étapes** sur un exercice
+
+## Structure de cette séance (3 h)
+
+- ~45–60 min : concepts, chacun suivi d'un court exo
+- démo live *Two Sum* (du naïf au `dict`)
+- le reste du temps : résolution live (échauffement, ★ collectifs, autonomie)
+
+Les énoncés complets de la banque sont **dans ces slides**.
 
 ## Pourquoi mesurer le coût ?
 
@@ -179,6 +186,17 @@ On compte la mémoire **en plus** de l'entrée.
 
 « Modifier sur place » n'implique pas toujours un espace $O(1)$ si la pile d'appels grossit.
 
+## Exo immédiat : classer le coût
+
+Sans coder, donner $\Theta$ du temps et de l'espace auxiliaire :
+
+1. `return a[n // 2]` sur une liste de taille $n$
+2. parcourir `a` une fois pour calculer le maximum
+3. pour chaque paire `(i, j)` avec `i < j`, tester `a[i] == a[j]`
+4. `while n > 1: n //= 2` avec un corps constant
+
+Corriger à voix haute avant de passer à `list`.
+
 ## Tableaux dynamiques (`list`)
 
 En Python, `list` = tableau dynamique contigu.
@@ -200,6 +218,8 @@ Si on double la capacité à chaque fois :
 - les rares copies coûtent $O(n)$, mais de moins en moins souvent
 - sur $n$ `append` : coût total $\Theta(n)$ ⇒ **$O(1)$ amorti** par opération
 
+Ancre : Goodrich §5.3.2 (tableaux dynamiques).
+
 ## Point d'ancrage : preuve (agrégat)
 
 Capacités successives : $1, 2, 4, \ldots, 2^{k}$ avec $2^{k} \ge n$.
@@ -212,6 +232,16 @@ Total pour $n$ `append` : $O(n)$ ⇒ amorti $O(1)$.
 
 (La méthode des potentiels donne la même conclusion, plus fine.)
 
+## Exo immédiat : pièges de `list`
+
+Répondre sans machine :
+
+- coût de `a.pop(0)` dans une boucle de $n$ tours ?
+- coût de `x in a` répété $n$ fois sur une `list` ?
+- un `append` peut-il coûter $O(n)$ un jour, tout en restant $O(1)$ amorti ?
+
+On revient à ces questions après les dictionnaires.
+
 ## Dictionnaire et ensemble : l'idée
 
 Besoin fréquent : « ai-je déjà vu cette valeur ? » ou « quelle info est liée à cette clé ? »
@@ -221,7 +251,7 @@ Structures Python :
 - `dict` : **clé → valeur**
 - `set` : ensemble de clés (présence / absence)
 
-Derrière : une *hash table* (table de hachage).
+Derrière : une *hash table* (table de hachage). Ancre visuelle : Canning ch. 11.
 
 ## *Hash table* : principe
 
@@ -251,7 +281,7 @@ Situations fréquentes dès aujourd'hui :
 - retrouver l'indice d'une valeur déjà vue → `dict`
 - tester rapidement une présence → `set` plutôt que `x in list`
 
-Trade-off : on paie de la **mémoire** pour gagner du **temps**.
+Compromis : on paie de la **mémoire** pour gagner du **temps**.
 
 ## Pièges Python (1/2)
 
@@ -280,6 +310,33 @@ Autres :
 - `list.copy()` / slicing `a[:]` : $O(n)$
 - tri `sorted(a)` : $O(n \log n)$ et nouvelle liste
 
+## Exo immédiat ★ Contains Duplicate
+
+**Contrat.** Liste d'entiers `nums`. Renvoyer `True` s'il existe deux indices distincts avec la même valeur.
+
+À faire **maintenant**, avant la méthode formelle :
+
+1. Un exemple ` [1, 2, 3, 1] ` et un contre-exemple
+2. Naïf : toutes les paires, coût ?
+3. Version avec `set` : un seul parcours
+4. Coder 5–8 lignes, tester `[]`, `[1]`, tous uniques, un doublon en tête
+
+★ = correction collective possible si le groupe bloque.
+
+## Exo immédiat ★ Valid Anagram
+
+**Contrat.** Deux chaînes `s` et `t`. Renvoyer `True` si elles ont exactement les mêmes lettres, avec les mêmes multiplicités.
+
+Idée à retenir : un dictionnaire de fréquences (cousin : EPI 9.1 *Is an anonymous letter constructible?*).
+
+Pistes si bloqué :
+
+- même longueur d'abord
+- `Counter(s) == Counter(t)`, ou un `dict` écrit à la main
+- coût naïf par tris : $O(n \log n)$ ; fréquences : $O(n)$
+
+Coder, puis comparer les deux versions à voix haute.
+
 ## Une méthode pour résoudre un exercice
 
 Avant de coder, on suit **toujours** les mêmes 7 étapes.
@@ -288,6 +345,8 @@ Objectif : ne pas se jeter sur le clavier, et pouvoir expliquer sa démarche.
 
 Les noms anglais de patterns (*sliding window*, *DP*, …) viendront plus tard dans le cours.  
 Aujourd'hui : la **démarche**.
+
+Adaptation pédagogique de la démarche d'entretien (Gayle Laakmann McDowell, *Cracking the Coding Interview*, « Walking Through a Problem »).
 
 ## 1. Clarification
 
@@ -436,17 +495,70 @@ Bilan :
 - version `dict` : $O(n)$ moyen / $O(n)$
 - signal : « complément déjà vu » ⇒ dictionnaire
 
-## Exercices de la séance
+## Exo immédiat ★ Two Sum (variantes)
 
-1. **Contains Duplicate**
-2. **Valid Anagram**
-3. **Two Sum**
-4. **Best Time to Buy/Sell Stock**
-5. **Product of Array Except Self**
+Après la démo, refaire **Two Sum** sans regarder le code, puis :
+
+- renvoyer les **valeurs** plutôt que les indices (que change le `dict` ?)
+- lister **toutes** les paires d'indices (attention aux doublons de valeurs)
+- 7 étapes à voix haute, comme à l'oral
+
+## Banque de séance (suite)
+
+Travailler dans l'ordre. La liste n'est **pas** à finir en 2 h.
+
+| Rôle | Problème |
+| --- | --- |
+| Échauffement (déjà vu) | Contains Duplicate, Valid Anagram, Two Sum |
+| ★ collectif | Best Time to Buy and Sell Stock |
+| ★ collectif | Product of Array Except Self |
+| Autonomie | Group Anagrams |
+| Autonomie | Dürr 4.3 *Duplicates in a Range* |
+| Bonus | First Missing Positive (Hard) |
 
 Pour chacun : les 7 étapes **avant** de coder.
 
-Ressources : fiche mémo Python DSA + grille d'évaluation de l'oral.
+## ★ Best Time to Buy and Sell Stock
+
+**Contrat.** `prices[i]` = prix au jour $i$. Un seul achat puis une seule vente **après**. Maximiser le profit (0 si impossible).
+
+Signaux : un seul passage, retenir le minimum vu jusqu'ici.
+
+Naïf : toutes les paires de jours, $O(n^2)$.
+
+Cible : $O(n)$ temps, $O(1)$ espace.
+
+Tests : prix décroissants, un seul jour, plateau.
+
+## Product of Array Except Self
+
+**Contrat.** Pour chaque `i`, le produit de tous les éléments **sauf** `nums[i]`. Interdit d'utiliser la division. Temps $O(n)$.
+
+Idée voisine : EPI 21.2 *maximum product of all entries but one*.
+
+Piste : un tableau de préfixes, puis un balayage suffixe (ou une variable suffixe).
+
+Cas limites : un zéro, deux zéros, négatifs.
+
+## Autonomie : Group Anagrams
+
+**Contrat.** Grouper les mots qui sont anagrammes les uns des autres. L'ordre des groupes n'importe pas.
+
+Piste : clé canonique = lettres triées, ou tuple de 26 compteurs.
+
+Coût : $n$ mots de longueur $k$ ⇒ $O(nk)$ si compteurs, $O(nk\log k)$ si tri.
+
+## Autonomie : Dürr 4.3 *Duplicates in a Range*
+
+Question type : dans une fenêtre de taille bornée (ou une plage de valeurs), détecter un doublon trop proche.
+
+Relier au `set` d'une fenêtre glissante **avant** d'introduire le nom *sliding window* en S3.
+
+## Bonus : First Missing Positive
+
+**Contrat.** Premier entier **strictement positif** absent d'un tableau non trié. Viser $O(n)$ temps et $O(1)$ espace **hors énoncé** (mutation autorisée selon le contrat).
+
+Hors correction collective. Utile comme variante d'oral plus tard.
 
 ## Repères pour aujourd'hui
 
@@ -458,11 +570,14 @@ Ressources : fiche mémo Python DSA + grille d'évaluation de l'oral.
 | Max / min en un seul passage | une variable |
 | Produits sans l'élément courant | deux passes (préfixe / suffixe) |
 
+Ressources : fiche mémo Python DSA + grille d'évaluation de l'oral.
+
 ## Conclusion
 
 - D'abord comprendre le **coût** (temps / espace, $O$)
 - Puis les outils Python (`list`, `dict`, `set`) et leurs pièges
 - Ensuite la **méthode en 7 étapes** pour structurer une solution
+- Chaque concept a été suivi d'un exo court, puis la banque live
 - Le cadrage *coding interview* / oral vient **après** ces bases
 
 Prochaine séance : récursivité et *divide and conquer*.
@@ -470,8 +585,6 @@ Prochaine séance : récursivité et *divide and conquer*.
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>
   <a href="cours_seance_01.html">Slides</a>
-  <a href="quiz_seance_01.html">Quiz</a>
-  <a href="exercices_seance_01.html">Exercices</a>
 </nav>
 
 <footer class="site-footer"><a href="mailto:shuraux@he2b.be">Sylvain Huraux - HE2B - ISIB</a></footer>
