@@ -13,16 +13,6 @@ Vous y trouverez l'ensemble des ressources pédagogiques du cours :
 - **Structure type** : ~45–60 min de concepts entrelacés avec la pratique, démo live, puis résolution collective le reste du temps
 - **Évaluation** : oral façon *coding interview* (25 min, un exercice tiré d'une banque)
 
-## Programme des 14 séances
-
-| Bloc | Séances | Contenu |
-| --- | --- | --- |
-| Fondations | 1–2 | Complexité, *hash*, récursivité, *divide and conquer* |
-| Structures linéaires et patterns | 3–5 | *Two pointers*, *sliding window*, *prefix sums*, *linked lists*, *stacks*, *queues*, *sorting* |
-| Arbres et *heaps* | 6–8 | *Binary trees*, *BST*, *heaps*, Tries |
-| Graphes | 9–11 | Parcours, *topological sort*, Union-Find, *shortest paths* |
-| Paradigmes et synthèse | 12–14 | *Dynamic programming*, *greedy*, *backtracking*, intervalles, *bit manipulation* |
-
 ## Tableau des séances
 
 <table>
