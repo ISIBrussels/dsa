@@ -17,7 +17,7 @@ Bloc : Fondations
 
 ---
 
-## Plan du jour
+## Plan
 
 1. Pourquoi un programme peut être « trop lent »
 2. Mesurer le coût : temps et mémoire

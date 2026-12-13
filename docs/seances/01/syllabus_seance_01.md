@@ -5,7 +5,7 @@
   <a href="cours_seance_01.html">Slides</a>
 </nav>
 
-## Plan du jour
+## Plan
 
 1. Pourquoi un programme peut être « trop lent »
 2. Mesurer le coût : temps et mémoire
