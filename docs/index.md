@@ -11,7 +11,6 @@ Vous y trouverez l'ensemble des ressources pédagogiques du cours :
 
 - **Format** : 14 séances de 3 h (42 h)
 - **Structure type** : ~45–60 min de concepts entrelacés avec la pratique, démo live, puis résolution collective le reste du temps
-- **Évaluation** : oral façon *coding interview* (25 min, un exercice tiré d'une banque)
 
 ## Tableau des séances
 
@@ -111,13 +110,5 @@ Vous y trouverez l'ensemble des ressources pédagogiques du cours :
 </tr>
 </tbody>
 </table>
-
-## Examen oral
-
-- Durée : 25 minutes, entretien technique au tableau ou sur éditeur partagé
-- Tirage d'un problème dans une banque connue
-- Grille : clarification, complexité naïve vs optimale, code Python, tests, questions de suivi
-
-La séance 1 introduit la méthode en 7 étapes **après** les bases de complexité et de *hash*. L'oral et le cadrage *coding interview* viennent ensuite, pas en ouverture du cours.
 
 <footer class="site-footer"><a href="mailto:shuraux@he2b.be">Sylvain Huraux - HE2B - ISIB</a></footer>
