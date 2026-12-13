@@ -3,6 +3,7 @@
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>
   <a href="cours_seance_07.html">Slides</a>
+  <a href="exercices_seance_07.html">Exercices</a>
 </nav>
 
 ## Plan
@@ -191,6 +192,7 @@ Prochaine séance : *heaps*, *priority queues*, Tries.
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>
   <a href="cours_seance_07.html">Slides</a>
+  <a href="exercices_seance_07.html">Exercices</a>
 </nav>
 
 <footer class="site-footer"><a href="mailto:shuraux@he2b.be">Sylvain Huraux - HE2B - ISIB</a></footer>

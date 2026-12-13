@@ -11,7 +11,7 @@ footer: "[Accueil](../../index.html)"
 
 *Topological sort* et Union-Find
 
-[Syllabus](syllabus_seance_10.html)
+[Syllabus](syllabus_seance_10.html) · [Exercices](exercices_seance_10.html)
 
 ---
 

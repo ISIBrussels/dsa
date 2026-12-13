@@ -11,7 +11,7 @@ footer: "[Accueil](../../index.html)"
 
 *Dynamic programming* (1/2)
 
-[Syllabus](syllabus_seance_12.html)
+[Syllabus](syllabus_seance_12.html) · [Exercices](exercices_seance_12.html)
 
 ---
 

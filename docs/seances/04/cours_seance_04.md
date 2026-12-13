@@ -11,7 +11,7 @@ footer: "[Accueil](../../index.html)"
 
 *Linked lists*, *stacks*, *queues*
 
-[Syllabus](syllabus_seance_04.html)
+[Syllabus](syllabus_seance_04.html) · [Exercices](exercices_seance_04.html)
 
 ---
 

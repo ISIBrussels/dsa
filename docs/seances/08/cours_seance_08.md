@@ -11,7 +11,7 @@ footer: "[Accueil](../../index.html)"
 
 *Heaps*, *priority queues*, Tries
 
-[Syllabus](syllabus_seance_08.html)
+[Syllabus](syllabus_seance_08.html) · [Exercices](exercices_seance_08.html)
 
 ---
 

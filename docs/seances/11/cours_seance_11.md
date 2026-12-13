@@ -11,7 +11,7 @@ footer: "[Accueil](../../index.html)"
 
 *Shortest paths*
 
-[Syllabus](syllabus_seance_11.html)
+[Syllabus](syllabus_seance_11.html) · [Exercices](exercices_seance_11.html)
 
 ---
 

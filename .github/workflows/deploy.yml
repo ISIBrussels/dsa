@@ -45,9 +45,9 @@ jobs:
             fi
           done
 
-      - name: Build flat Markdown pages (syllabus)
+      - name: Build flat Markdown pages (syllabus, exercices)
         run: |
-          for kind_spec in "syllabus:Syllabus"; do
+          for kind_spec in "syllabus:Syllabus" "exercices:Exercices"; do
             kind="${kind_spec%%:*}"
             title_suffix="${kind_spec##*:}"
             for file in docs/seances/*/${kind}_seance_*.md; do
@@ -87,6 +87,7 @@ jobs:
           sed -E \
             -e 's#(seances/[0-9]{2}/cours_seance_[0-9]{2})\.md#\1.html#g' \
             -e 's#(seances/[0-9]{2}/syllabus_seance_[0-9]{2})\.md#\1.html#g' \
+            -e 's#(seances/[0-9]{2}/exercices_seance_[0-9]{2})\.md#\1.html#g' \
             docs/index.md > /tmp/pages-index.md
 
           body="$(marked --gfm /tmp/pages-index.md)"

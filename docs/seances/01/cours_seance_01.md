@@ -11,7 +11,7 @@ footer: "[Accueil](../../index.html)"
 
 Complexité, tableaux et *hash*
 
-[Syllabus](syllabus_seance_01.html)
+[Syllabus](syllabus_seance_01.html) · [Exercices](exercices_seance_01.html)
 
 ---
 

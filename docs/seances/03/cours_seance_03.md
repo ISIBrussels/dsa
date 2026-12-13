@@ -11,7 +11,7 @@ footer: "[Accueil](../../index.html)"
 
 *Two pointers*, *sliding window*, *prefix sums*
 
-[Syllabus](syllabus_seance_03.html)
+[Syllabus](syllabus_seance_03.html) · [Exercices](exercices_seance_03.html)
 
 ---
 

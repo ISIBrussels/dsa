@@ -11,7 +11,7 @@ footer: "[Accueil](../../index.html)"
 
 *Sorting* et recherche avancée
 
-[Syllabus](syllabus_seance_05.html)
+[Syllabus](syllabus_seance_05.html) · [Exercices](exercices_seance_05.html)
 
 ---
 

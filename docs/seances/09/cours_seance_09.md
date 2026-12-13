@@ -11,7 +11,7 @@ footer: "[Accueil](../../index.html)"
 
 Représentations et parcours de graphes
 
-[Syllabus](syllabus_seance_09.html)
+[Syllabus](syllabus_seance_09.html) · [Exercices](exercices_seance_09.html)
 
 ---
 

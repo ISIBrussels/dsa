@@ -11,7 +11,7 @@ Dépôt du cours **Algorithmique & Structure de Données** (DSA, Master 1 Info) 
 
 - Landing page GitHub Pages : [https://isibrussels.github.io/dsa/](https://isibrussels.github.io/dsa/)  
   *(dépôt : [`ISIBrussels/dsa`](https://github.com/ISIBrussels/dsa))*
-- Slides et syllabus : liens ci-dessous
+- Slides, syllabus et pages d'énoncés : liens ci-dessous
 
 ## Plan des séances
 
@@ -34,20 +34,20 @@ Dépôt du cours **Algorithmique & Structure de Données** (DSA, Master 1 Info) 
 
 ## Séances
 
-- **Séance 1 — Complexité, tableaux et *hash*** : [Slides](docs/seances/01/cours_seance_01.md) · [Syllabus](docs/seances/01/syllabus_seance_01.md)
-- **Séance 2 — Récursivité et *divide and conquer*** : [Slides](docs/seances/02/cours_seance_02.md) · [Syllabus](docs/seances/02/syllabus_seance_02.md)
-- **Séance 3 — *Two pointers*, *sliding window*, *prefix sums*** : [Slides](docs/seances/03/cours_seance_03.md) · [Syllabus](docs/seances/03/syllabus_seance_03.md)
-- **Séance 4 — *Linked lists*, *stacks*, *queues*** : [Slides](docs/seances/04/cours_seance_04.md) · [Syllabus](docs/seances/04/syllabus_seance_04.md)
-- **Séance 5 — *Sorting* et recherche avancée** : [Slides](docs/seances/05/cours_seance_05.md) · [Syllabus](docs/seances/05/syllabus_seance_05.md)
-- **Séance 6 — *Binary trees* et parcours** : [Slides](docs/seances/06/cours_seance_06.md) · [Syllabus](docs/seances/06/syllabus_seance_06.md)
-- **Séance 7 — *BST* et équilibrage** : [Slides](docs/seances/07/cours_seance_07.md) · [Syllabus](docs/seances/07/syllabus_seance_07.md)
-- **Séance 8 — *Heaps*, *priority queues*, Tries** : [Slides](docs/seances/08/cours_seance_08.md) · [Syllabus](docs/seances/08/syllabus_seance_08.md)
-- **Séance 9 — Représentations et parcours de graphes** : [Slides](docs/seances/09/cours_seance_09.md) · [Syllabus](docs/seances/09/syllabus_seance_09.md)
-- **Séance 10 — *Topological sort* et Union-Find** : [Slides](docs/seances/10/cours_seance_10.md) · [Syllabus](docs/seances/10/syllabus_seance_10.md)
-- **Séance 11 — *Shortest paths*** : [Slides](docs/seances/11/cours_seance_11.md) · [Syllabus](docs/seances/11/syllabus_seance_11.md)
-- **Séance 12 — *Dynamic programming* (1/2)** : [Slides](docs/seances/12/cours_seance_12.md) · [Syllabus](docs/seances/12/syllabus_seance_12.md)
-- **Séance 13 — *Dynamic programming* (2/2), *greedy*, backtracking** : [Slides](docs/seances/13/cours_seance_13.md) · [Syllabus](docs/seances/13/syllabus_seance_13.md)
-- **Séance 14 — Synthèse : signaux de pattern, intervalles, *bit manipulation*** : [Slides](docs/seances/14/cours_seance_14.md) · [Syllabus](docs/seances/14/syllabus_seance_14.md)
+- **Séance 1 — Complexité, tableaux et *hash*** : [Slides](docs/seances/01/cours_seance_01.md) · [Syllabus](docs/seances/01/syllabus_seance_01.md) · [Exercices](docs/seances/01/exercices_seance_01.md)
+- **Séance 2 — Récursivité et *divide and conquer*** : [Slides](docs/seances/02/cours_seance_02.md) · [Syllabus](docs/seances/02/syllabus_seance_02.md) · [Exercices](docs/seances/02/exercices_seance_02.md)
+- **Séance 3 — *Two pointers*, *sliding window*, *prefix sums*** : [Slides](docs/seances/03/cours_seance_03.md) · [Syllabus](docs/seances/03/syllabus_seance_03.md) · [Exercices](docs/seances/03/exercices_seance_03.md)
+- **Séance 4 — *Linked lists*, *stacks*, *queues*** : [Slides](docs/seances/04/cours_seance_04.md) · [Syllabus](docs/seances/04/syllabus_seance_04.md) · [Exercices](docs/seances/04/exercices_seance_04.md)
+- **Séance 5 — *Sorting* et recherche avancée** : [Slides](docs/seances/05/cours_seance_05.md) · [Syllabus](docs/seances/05/syllabus_seance_05.md) · [Exercices](docs/seances/05/exercices_seance_05.md)
+- **Séance 6 — *Binary trees* et parcours** : [Slides](docs/seances/06/cours_seance_06.md) · [Syllabus](docs/seances/06/syllabus_seance_06.md) · [Exercices](docs/seances/06/exercices_seance_06.md)
+- **Séance 7 — *BST* et équilibrage** : [Slides](docs/seances/07/cours_seance_07.md) · [Syllabus](docs/seances/07/syllabus_seance_07.md) · [Exercices](docs/seances/07/exercices_seance_07.md)
+- **Séance 8 — *Heaps*, *priority queues*, Tries** : [Slides](docs/seances/08/cours_seance_08.md) · [Syllabus](docs/seances/08/syllabus_seance_08.md) · [Exercices](docs/seances/08/exercices_seance_08.md)
+- **Séance 9 — Représentations et parcours de graphes** : [Slides](docs/seances/09/cours_seance_09.md) · [Syllabus](docs/seances/09/syllabus_seance_09.md) · [Exercices](docs/seances/09/exercices_seance_09.md)
+- **Séance 10 — *Topological sort* et Union-Find** : [Slides](docs/seances/10/cours_seance_10.md) · [Syllabus](docs/seances/10/syllabus_seance_10.md) · [Exercices](docs/seances/10/exercices_seance_10.md)
+- **Séance 11 — *Shortest paths*** : [Slides](docs/seances/11/cours_seance_11.md) · [Syllabus](docs/seances/11/syllabus_seance_11.md) · [Exercices](docs/seances/11/exercices_seance_11.md)
+- **Séance 12 — *Dynamic programming* (1/2)** : [Slides](docs/seances/12/cours_seance_12.md) · [Syllabus](docs/seances/12/syllabus_seance_12.md) · [Exercices](docs/seances/12/exercices_seance_12.md)
+- **Séance 13 — *Dynamic programming* (2/2), *greedy*, backtracking** : [Slides](docs/seances/13/cours_seance_13.md) · [Syllabus](docs/seances/13/syllabus_seance_13.md) · [Exercices](docs/seances/13/exercices_seance_13.md)
+- **Séance 14 — Synthèse : signaux de pattern, intervalles, *bit manipulation*** : [Slides](docs/seances/14/cours_seance_14.md) · [Syllabus](docs/seances/14/syllabus_seance_14.md) · [Exercices](docs/seances/14/exercices_seance_14.md)
 
 ## Structure type d'une séance
 
@@ -55,14 +55,14 @@ Dépôt du cours **Algorithmique & Structure de Données** (DSA, Master 1 Info) 
 - démo live coding intégrée au fil du cours
 - reste du temps : résolution live (échauffement, ★ collectifs, autonomie)
 
-Les énoncés de la banque de séance sont dans les slides (et donc dans le syllabus). Pas de quiz. Pas de page d'exercices séparée.
+Les énoncés de la banque de séance sont dans les slides (et donc dans le syllabus), et aussi sur une page `exercices_seance_NN.md` par séance (énoncés seuls, pour l'oral). Pas de quiz. Pas de corrigés sur ces pages.
 
 ## Structure du dépôt
 
 Alignée sur les dépôts `methodo-algo`, `tech-info-1` et `labo-tech-info-*` :
 
 - `docs/index.md` — page d'accueil du site GitHub Pages
-- `docs/seances/NN/` — contenu de chaque séance (`cours_seance_NN.md` Marp, `syllabus_seance_NN.md`)
+- `docs/seances/NN/` — contenu de chaque séance (`cours_seance_NN.md` Marp, `syllabus_seance_NN.md`, `exercices_seance_NN.md`)
 - `docs/themes/` — thème Marp canonique `isib` (+ alias `dsa`) et `pages.css`
 - `scripts/generate-syllabus.mjs` — régénère les syllabus à partir des slides
 - `.github/workflows/deploy.yml` — build Marp + déploiement Pages
