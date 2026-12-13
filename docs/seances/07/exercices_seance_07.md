@@ -1,6 +1,6 @@
 # Séance 7 — Exercices
 
-Banque d'énoncés de la séance (échauffement, ★, autonomie, bonus). Pour l'oral et la révision. Pas de corrigés.
+Banque d'énoncés de la séance. Pratique individuelle ; l'examen est individuel. Pas de corrigés.
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>
@@ -8,13 +8,9 @@ Banque d'énoncés de la séance (échauffement, ★, autonomie, bonus). Pour l'
   <a href="syllabus_seance_07.html">Syllabus</a>
 </nav>
 
-## Échauffement
-
 ### Recherche / insertion (papier)
 
 *BST* vide. Insérer `5, 2, 8, 1, 3`. Dessiner l'arbre. Chercher `3`, puis `4` (chemin parcouru). Insérer `7` et redessiner.
-
-## ★ Collectif
 
 ### Validate Binary Search Tree
 
@@ -29,8 +25,6 @@ $k$-ième plus petite valeur ($k$ 1-based).
 Reconstruire l'arbre binaire (clés uniques) à partir du préfixe et de l'infixe.
 
 Variante : *BST* à partir du seul préfixe (pas besoin d'infixe).
-
-## Autonomie
 
 ### Serialize and Deserialize Binary Tree
 
@@ -47,8 +41,6 @@ Tableau trié. Construire un *BST* **équilibré en hauteur**.
 ### Rotations AVL (papier)
 
 Canning ch. 10. Insérer `10, 20, 30` dans un AVL vide : déséquilibre RR et rotation gauche. Puis `30, 10, 20` : cas LR. Pas d'AVL complet. Titre de chapitre seulement.
-
-## Bonus
 
 ### Recover Binary Search Tree
 

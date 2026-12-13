@@ -178,7 +178,7 @@ Donner $\Theta$ de :
 
 ---
 
-## Warm-up pédagogique : Hanoi / *mergesort*
+## Hanoi / *mergesort*
 
 Canning ch. 6 : Tower of Hanoi et *mergesort* récursif.
 
@@ -242,9 +242,9 @@ Montrer qu'un mauvais `lo = mid` peut **boucler**.
 
 ---
 
-## Exo immédiat ★ Binary Search
+## Exo immédiat : Binary Search
 
-Coder la version standard, puis **★ first occurrence** :
+Coder la version standard, puis **first occurrence** :
 
 - si `a[mid] == x`, continuer à gauche (`hi = mid` ou `hi = mid - 1` selon l'intervalle)
 - à la fin, vérifier que l'indice retenu est bien un hit
@@ -269,16 +269,18 @@ Aujourd'hui : un premier arbre (parenthèses). Approfondissement en S13.
 
 ## Banque de séance
 
-| Rôle | Problème |
-| --- | --- |
-| Échauffement | Canning ch. 6 Hanoi / *mergesort* (papier) |
-| ★ | Power(x, n) ; Binary Search (+ first occ.) ; Merge Two Sorted Lists |
-| Autonomie | Search Insert Position ; Find Peak Element ; Generate Parentheses |
-| Bonus | EPI 12.1 *Generate the power set* |
+- Canning ch. 6 Hanoi / *mergesort* (papier)
+- Power(x, n)
+- Binary Search (+ first occ.)
+- Merge Two Sorted Lists
+- Search Insert Position
+- Find Peak Element
+- Generate Parentheses
+- EPI 12.1 *Generate the power set*
 
 ---
 
-## ★ Power(x, n)
+## Power(x, n)
 
 **Contrat.** Calculer $x^n$ ($n$ entier, éventuellement négatif). Viser $O(\log |n|)$.
 
@@ -290,7 +292,7 @@ Version récursive **et** itérative (bits de $n$).
 
 ---
 
-## ★ Merge Two Sorted Lists
+## Merge Two Sorted Lists
 
 **Contrat.** Deux listes Python **déjà triées**. Produire une liste triée fusionnée. Dürr 4.1.
 
@@ -334,13 +336,13 @@ Choix : ajouter `(` si `ouvertes < n` ; ajouter `)` si `fermees < ouvertes`.
 
 ---
 
-## Bonus : EPI 12.1 *Generate the power set*
+## EPI 12.1 *Generate the power set*
 
 Toutes les sous-ensembles de `{0..n-1}` (ou d'une liste distincte).
 
 Deux vues : récursion « prendre / ne pas prendre », ou *bitmask* $0..2^n-1$.
 
-Hors correction si le temps manque. Réapparaît en S13 (*Subsets*).
+Réapparaît en S13 (*Subsets*).
 
 ---
 

@@ -59,7 +59,7 @@ Graphe : `5→2`, `5→0`, `4→0`, `4→1`, `2→3`, `3→1`.
 2. un ordre topo possible
 3. que se passe-t-il si on ajoute `1→5` ?
 
-## ★ Course Schedule
+## Course Schedule
 
 **Contrat.** $n$ cours, prérequis `[a, b]` = « $b$ avant $a$ ». Peut-on tout suivre ?
 
@@ -67,7 +67,7 @@ Construire le graphe, détecter un cycle (Kahn ou *DFS*).
 
 Clarifier le sens des arêtes (erreur fréquente).
 
-## ★ Course Schedule II
+## Course Schedule II
 
 **Contrat.** Renvoyer **un** ordre possible, ou `[]` s'il y a un cycle.
 
@@ -111,14 +111,14 @@ Sans ces heuristiques, un peigne rend `find` $O(n)$.
 2. `find(2)`, `find(5)`
 3. `union(2,4)` : nouvelle racine ?
 
-## ★ Number of Connected Components
+## Number of Connected Components
 
 **Contrat.** $n$ nœuds, arêtes non orientées. Nombre de composantes.
 
 UF : `n` au départ, chaque `union` réussie décrémente.  
 Ou *DFS* S9 : les deux sont acceptables ; UF brille si les arêtes **arrivent en flux**.
 
-## ★ Redundant Connection
+## Redundant Connection
 
 **Contrat.** Arbre + **une** arête en trop. Renvoyer l'arête qui crée le cycle (la dernière dans l'ordre de l'énoncé).
 
@@ -155,12 +155,17 @@ UF empêche les cycles. On s'arrête à $n-1$ arêtes.
 
 ## Banque de séance
 
-| Rôle | Problème |
-| --- | --- |
-| Échauffement | Kahn papier ; UF papier |
-| ★ | Course Schedule ; Schedule II ; Components / Redundant |
-| Autonomie | Valid Tree ; Accounts Merge ; Alien Dictionary ; Kruskal |
-| Bonus | Critical Connections (Tarjan, hors programme strict) |
+- Kahn papier
+- UF papier
+- Course Schedule
+- Course Schedule II
+- Number of Connected Components
+- Redundant Connection
+- Graph Valid Tree
+- Accounts Merge
+- Alien Dictionary
+- Kruskal
+- Critical Connections (Tarjan)
 
 ## Conclusion
 

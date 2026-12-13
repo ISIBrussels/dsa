@@ -32,7 +32,7 @@ L'état a besoin de **deux** préfixes / positions :
 
 Table `dp[n+1][m+1]`. Coût typique $O(nm)$.
 
-## ★ Longest Common Subsequence
+## Longest Common Subsequence
 
 **Contrat.** LCS de deux chaînes (sous-suite, pas forcément contiguë). Dürr 3.3.
 
@@ -43,7 +43,7 @@ Table `dp[n+1][m+1]`. Coût typique $O(nm)$.
 
 Bases : ligne / colonne 0 = 0. Réponse `dp[n][m]`.
 
-## Démo + ★ Edit Distance
+## Démo + Edit Distance
 
 **Contrat.** Min opérations (insert, delete, replace) pour passer de `word1` à `word2`. Dürr 3.2 *Levenshtein*.
 
@@ -111,7 +111,7 @@ def bt(état):
 
 Temps souvent exponentiel : l'élagage décide si c'est utilisable.
 
-## ★ Subsets / Permutations
+## Subsets / Permutations
 
 **Subsets.** EPI 12.1. Pour chaque indice : prendre ou non. $2^n$ sous-ensembles.
 
@@ -142,9 +142,9 @@ Placer une reine par ligne. Ensembles (ou booléens) : colonnes, diag `r-c`, dia
 
 Élagage : caractère différent, hors grille.
 
-(Word Search II : Trie, S8 bonus.)
+(Word Search II : Trie, S8.)
 
-## Bonus : Sudoku / Palindrome Partitioning
+## Sudoku / Palindrome Partitioning
 
 Dürr 15.4 *Sudoku* : *backtracking* + contraintes ligne / colonne / bloc.
 
@@ -152,12 +152,16 @@ Palindrome Partitioning : couper une chaîne en palindromes, lister toutes les p
 
 ## Banque de séance
 
-| Rôle | Problème |
-| --- | --- |
-| Échauffement | Jump Game (signal *greedy*) |
-| ★ | LCS ; Edit Distance ; Subsets ou Permutations |
-| Autonomie | Knapsack ; Combination Sum ; N-Queens ; Word Search |
-| Bonus | Sudoku ; Palindrome Partitioning |
+- Jump Game
+- Longest Common Subsequence
+- Edit Distance
+- Subsets / Permutations
+- 0/1 Knapsack
+- Combination Sum
+- N-Queens
+- Word Search
+- Sudoku
+- Palindrome Partitioning
 
 ## Conclusion
 

@@ -1,6 +1,6 @@
 # Séance 13 — Exercices
 
-Banque d'énoncés de la séance (échauffement, ★, autonomie, bonus). Pour l'oral et la révision. Pas de corrigés.
+Banque d'énoncés de la séance. Pratique individuelle ; l'examen est individuel. Pas de corrigés.
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>
@@ -8,13 +8,9 @@ Banque d'énoncés de la séance (échauffement, ★, autonomie, bonus). Pour l'
   <a href="syllabus_seance_13.html">Syllabus</a>
 </nav>
 
-## Échauffement
-
 ### Jump Game
 
 `nums[i]` = saut max depuis $i$. Peut-on atteindre la fin ?
-
-## ★ Collectif
 
 ### Longest Common Subsequence
 
@@ -32,8 +28,6 @@ Min opérations (insert, delete, replace) pour passer de `word1` à `word2`. Dü
 
 Clarifier : doublons dans l'entrée ?
 
-## Autonomie
-
 ### 0/1 Knapsack
 
 Objets poids / valeur, capacité $W$. Chaque objet 0 ou 1 fois. Valeur max. Dürr 11.1 *The Knapsack Problem*.
@@ -49,8 +43,6 @@ $n$ reines sur $n\times n$, aucune ne s'attaque (ligne, colonne, diagonales). Co
 ### Word Search
 
 Grille, un mot. Chemin 4-voisin, case une fois.
-
-## Bonus
 
 ### Dürr 15.4 *Sudoku*
 

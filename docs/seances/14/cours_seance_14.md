@@ -131,7 +131,7 @@ C'est Merge Intervals (S5), revu ici comme brique.
 
 ---
 
-## Démo live : ★ Insert Interval
+## Démo live : Insert Interval
 
 **Contrat.** Liste **déjà triée** sans chevauchement, plus un `newInterval`. Insérer et fusionner.
 
@@ -169,9 +169,9 @@ Attention à l'ordre début / fin à **égalité** de temps (réunion qui finit 
 
 ---
 
-## ★ Non-overlapping / Meeting Rooms II
+## Non-overlapping / Meeting Rooms II
 
-Faire **les deux** en autonomie courte après la démo :
+Faire **les deux** après la démo :
 
 - Non-overlapping : min suppressions  
 - Meeting Rooms II : min salles  
@@ -233,7 +233,7 @@ Naïf : `dict` de comptes, $O(n)$ espace.
 
 ---
 
-## ★ Single Number III
+## Single Number III
 
 **Contrat.** Deux valeurs uniques, les autres en double. Les renvoyer.
 
@@ -293,7 +293,7 @@ En Python, gérer le masque 32 bits et le signe (complément à deux) si l'énon
 Eau sur la case $i$ : `max(0, min(maxGauche, maxDroite) - h[i])`.
 
 *Two pointers* : avancer le côté du max le plus petit.  
-Ou *monotonic stack* des creux. S3 bonus, ici synthèse.
+Ou *monotonic stack* des creux. Révision S3, ici synthèse.
 
 ---
 
@@ -319,18 +319,23 @@ Questions de suivi : thread-safety hors sujet ; éviction, capacité 0.
 
 ## Banque de séance
 
-| Rôle | Problème |
-| --- | --- |
-| Échauffement | Counting Bits ; Single Number (après démo) |
-| ★ | Insert Interval ; Non-overlapping / Meeting Rooms II ; Single Number III |
-| Autonomie | Sum of Two Integers ; Trapping Rain Water ; LRU ; Dürr 5.3 |
-| Bonus | Number of 1 Bits ; mock oral (tirage S3–S13) |
+- Counting Bits
+- Single Number
+- Insert Interval
+- Non-overlapping Intervals / Meeting Rooms II
+- Single Number III
+- Sum of Two Integers
+- Trapping Rain Water
+- LRU Cache
+- Dürr 5.3
+- Number of 1 Bits
+- mock oral (tirage S3–S13)
 
 ---
 
 ## Mock oral (25 min)
 
-Tirer un problème de la banque S3–S13 (★ ou warm-up).
+Tirer un problème de la banque S3–S13.
 
 Grille :
 

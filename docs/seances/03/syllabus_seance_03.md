@@ -50,7 +50,7 @@ Chaque pas élimine une extrémité : $O(n)$ après un éventuel tri.
 
 Invariant : si la somme est trop petite, `lo` doit avancer ; trop grande, `hi` recule.
 
-## ★ Valid Palindrome
+## Valid Palindrome
 
 **Contrat.** Chaîne `s`. Ignorer la casse et les caractères non alphanumériques. Est-ce un palindrome ?
 
@@ -101,7 +101,7 @@ Fenêtre variable : étendre `R`, tant que somme $\ge$ `target`, tenter de rédu
 
 Pourquoi les **positifs** sont cruciaux ? Un négatif casserait la monotonie de la somme.
 
-## ★ Longest Substring Without Repeating Characters
+## Longest Substring Without Repeating Characters
 
 **Contrat.** Plus longue sous-chaîne **contiguë** sans caractère répété.
 
@@ -144,7 +144,7 @@ Cible : un passage, `dict` des fréquences de préfixes, $O(n)$ moyen.
 
 Initialiser le *hash* avec `{0: 1}` (préfixe vide).
 
-## Démo live : ★ 3Sum
+## Démo live : 3Sum
 
 **Contrat.** Tous les triplets **uniques** de somme 0. EPI 14.1 *The 3-sum problem* ; Dürr 11.4 *The k-sum Problem*.
 
@@ -156,7 +156,7 @@ Initialiser le *hash* avec `{0: 1}` (préfixe vide).
 6. Coder, *dry run*
 7. Bilan
 
-## ★ 3Sum : points de vigilance
+## 3Sum : points de vigilance
 
 - tri $O(n\log n)$ dominé par la double boucle $O(n^2)$
 - `i` s'arrête quand `nums[i] > 0` (le reste est $\ge 0$)
@@ -189,20 +189,23 @@ Lien préfixes : Kadane = meilleur `pref[R] - min pref` vu avant `R`.
 
 ## Banque de séance
 
-| Rôle | Problème |
-| --- | --- |
-| Échauffement | Valid Palindrome ; Two Sum II ; Min Size Subarray Sum |
-| ★ | 3Sum ; Longest Substring Without Repeating ; (si temps) Kadane |
-| Autonomie | Container With Most Water ; Subarray Sum Equals K |
-| Bonus | Trapping Rain Water (aussi S14) |
+- Valid Palindrome
+- Two Sum II
+- Min Size Subarray Sum
+- 3Sum
+- Longest Substring Without Repeating
+- Maximum Subarray (Kadane)
+- Container With Most Water
+- Subarray Sum Equals K
+- Trapping Rain Water (aussi S14)
 
-## Bonus : Trapping Rain Water
+## Trapping Rain Water
 
 **Contrat.** Hauteurs. Combien d'eau retenue après pluie ?
 
 Signaux multiples : *two pointers* (max gauche / droite) **ou** *monotonic stack*.
 
-Hors ★ si le temps manque. On le reprend en S14 comme révision.
+On le reprend en S14 comme révision.
 
 ## Conclusion
 

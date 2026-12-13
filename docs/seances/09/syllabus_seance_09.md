@@ -116,7 +116,7 @@ Tant qu'il reste un sommet non vu : lancer *DFS* / *BFS*, compter $+1$. Dürr 6.
 
 Temps toujours $O(V+E)$.
 
-## Démo + ★ Number of Islands
+## Démo + Number of Islands
 
 **Contrat.** Grille `'1'` terre, `'0'` eau. Une île = composante 4-connexe de terres.
 
@@ -126,7 +126,7 @@ EPI 15.1 *Paint a Boolean matrix* ; Dürr 6.2 *Implicit Graphs*.
 
 Marquage : muter la grille (`'1'` → `'0'`) ou un `set` de couples.
 
-## ★ Clone Graph
+## Clone Graph
 
 **Contrat.** Copie profonde d'un graphe non orienté (nœuds avec `neighbors`).
 
@@ -134,7 +134,7 @@ Marquage : muter la grille (`'1'` → `'0'`) ou un `set` de couples.
 
 Attention aux cycles : le *hash* évite de recloner.
 
-## ★ Rotting Oranges (*BFS* multi-source)
+## Rotting Oranges (*BFS* multi-source)
 
 **Contrat.** `2` pourri, `1` frais, `0` vide. Chaque minute, un frais 4-voisin d'un pourri pourrit. Minutes jusqu'à plus de frais (`-1` si impossible).
 
@@ -168,14 +168,16 @@ Sur un petit graphe non orienté donné en liste d'adjacence :
 
 ## Banque de séance
 
-| Rôle | Problème |
-| --- | --- |
-| Échauffement | Flood Fill ; mini Dürr 6.3–6.5 |
-| ★ | Islands ; Clone Graph ; Rotting Oranges |
-| Autonomie | Pacific Atlantic ; Max Area |
-| Bonus | Surrounded Regions |
+- Flood Fill
+- mini Dürr 6.3–6.5
+- Number of Islands
+- Clone Graph
+- Rotting Oranges
+- Pacific Atlantic Water Flow
+- Max Area of Island
+- Surrounded Regions
 
-## Bonus : Surrounded Regions
+## Surrounded Regions
 
 Capturer les régions de `'O'` **entièrement** entourées de `'X'`.
 

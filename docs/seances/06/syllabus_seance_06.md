@@ -120,7 +120,7 @@ Ex. hauteur = `1 + max(hL, hR)`.
 
 Choisir selon **où** se calcule la réponse (à la feuille, ou à chaque nœud).
 
-## Démo + ★ Maximum Depth
+## Démo + Maximum Depth
 
 **Contrat.** Nombre de nœuds sur le plus long chemin racine → feuille (souvent hauteur + 1 si racine seule = 1 : **lire l'énoncé**).
 
@@ -128,7 +128,7 @@ Ascendant : `0` si `None`, sinon `1 + max(depth(left), depth(right))`.
 
 Version *BFS* : compter les niveaux.
 
-## ★ Invert Binary Tree
+## Invert Binary Tree
 
 **Contrat.** Pour chaque nœud, échanger `left` et `right`.
 
@@ -142,7 +142,7 @@ def invert(u):
 
 Itératif : *stack* ou *queue*, même échange à chaque nœud.
 
-## ★ Binary Tree Level Order Traversal
+## Binary Tree Level Order Traversal
 
 **Contrat.** Liste de listes : valeurs niveau par niveau, gauche → droite.
 
@@ -187,12 +187,15 @@ Ascendant : renvoyer `-1` dès qu'un sous-arbre est déséquilibré ; sinon la h
 
 ## Banque de séance
 
-| Rôle | Problème |
-| --- | --- |
-| Échauffement | lecture d'arbre ; Maximum Depth |
-| ★ | Depth ; Invert ; Level Order |
-| Autonomie | LCA ; Diameter ; Path Sum ; EPI 6.1 |
-| Bonus | Serialize / Deserialize (début S7) |
+- lecture d'arbre
+- Maximum Depth
+- Invert Binary Tree
+- Level Order Traversal
+- LCA
+- Diameter
+- Path Sum
+- EPI 6.1
+- Serialize / Deserialize (début S7)
 
 ## Conclusion
 

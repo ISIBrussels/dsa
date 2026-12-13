@@ -18,7 +18,7 @@ footer: "[Accueil](../../index.html)"
 ## Plan
 
 1. *Linked list* : nœud, sentinelle, liste double
-2. Démo + ★ Reverse Linked List
+2. Démo + Reverse Linked List
 3. Cycle : Floyd (tortue / lièvre)
 4. *Stack* et *queue* (`deque`)
 5. *Monotonic stack*
@@ -91,11 +91,11 @@ Chaque nœud : `prev` et `next`.
 - supprimer un nœud dont on a la référence, sans chercher le précédent
 - coût mémoire : un pointeur de plus
 
-Base de LRU Cache (bonus / S14) : *hash* + liste double.
+Base de LRU Cache (S14) : *hash* + liste double.
 
 ---
 
-## Démo + ★ Reverse Linked List
+## Démo + Reverse Linked List
 
 **Contrat.** Inverser une liste simplement chaînée. Renvoyer la nouvelle tête.
 
@@ -140,9 +140,9 @@ Pour **trouver l'entrée** du cycle : après collision, un curseur à la tête, 
 
 ---
 
-## Exo immédiat ★ Linked List Cycle
+## Exo immédiat : Linked List Cycle
 
-Coder la détection (booléen). Puis, en autonomie rapide : renvoyer le nœud d'entrée, ou `None`.
+Coder la détection (booléen). Puis : renvoyer le nœud d'entrée, ou `None`.
 
 Tests : liste vide, un nœud sans cycle, un nœud qui pointe sur lui-même, cycle au milieu.
 
@@ -177,7 +177,7 @@ BFS (S6, S9) repose sur une file.
 
 ---
 
-## Exo immédiat ★ Valid Parentheses
+## Exo immédiat : Valid Parentheses
 
 **Contrat.** Chaîne de `()[]{}`. Est-elle bien parenthésée ?
 
@@ -238,16 +238,19 @@ Sentinelle + curseur de queue. Ne pas allouer de nouveaux nœuds si l'énoncé d
 
 ## Banque de séance
 
-| Rôle | Problème |
-| --- | --- |
-| Échauffement | Reverse Linked List (après démo) ; Valid Parentheses |
-| ★ | Reverse ; Cycle ; Valid Parentheses |
-| Autonomie | Daily Temperatures ; Min Stack ; Merge Two Sorted Lists ; Remove Nth |
-| Bonus | LRU Cache ; Dürr 13.3 *Largest Rectangle in a Histogram* |
+- Reverse Linked List
+- Valid Parentheses
+- Linked List Cycle
+- Daily Temperatures
+- Min Stack
+- Merge Two Sorted Lists
+- Remove Nth Node From End
+- LRU Cache
+- Dürr 13.3 *Largest Rectangle in a Histogram*
 
 ---
 
-## Bonus : LRU Cache
+## LRU Cache
 
 Capacité $k$. `get` / `put` en $O(1)$ moyen.
 

@@ -62,7 +62,7 @@ Invariant : la file est ordonnée par `dist` croissante (couches 0, 1, 2, …).
 
 ---
 
-## Exo immédiat ★ Word Ladder
+## Exo immédiat : Word Ladder
 
 **Contrat.** `beginWord`, `endWord`, dictionnaire. Plus courte chaîne où l'on change **une** lettre à la fois, chaque mot intermédiaire dans le dictionnaire. Longueur (0 si impossible).
 
@@ -162,7 +162,7 @@ Tableau `dist` après chaque figement. Chemin vers `D`.
 
 ---
 
-## ★ Network Delay Time
+## Network Delay Time
 
 **Contrat.** Graphe orienté pondéré, $n$ nœuds, source $k$. Temps pour que le signal atteigne **tous** les nœuds (`-1` si un nœud est injoignable).
 
@@ -201,7 +201,7 @@ $O(VE)$. Dürr 8.4.
 
 ---
 
-## ★ Cheapest Flights Within K Stops
+## Cheapest Flights Within K Stops
 
 **Contrat.** Vols pondérés, source, dest, au plus $K$ escales ($K+1$ arêtes). Prix min, ou `-1`.
 
@@ -219,7 +219,7 @@ Observer `dist` après chaque passe.
 
 ---
 
-## Bonus : Floyd-Warshall / Swim
+## Floyd-Warshall / Swim
 
 Dürr 8.5 *Floyd–Warshall* : $dp[k][i][j]$ = meilleur $i\to j$ en n'utilisant que $\{1..k\}$ comme intermédiaires. $O(V^3)$, $V$ petit.
 
@@ -229,12 +229,16 @@ Swim in Rising Water : le temps $t$ permet les cases $\le t$. *Binary search on 
 
 ## Banque de séance
 
-| Rôle | Problème |
-| --- | --- |
-| Échauffement | tracer Dijkstra ; Binary Matrix |
-| ★ | Word Ladder ; Network Delay Time ; Cheapest Flights K Stops |
-| Autonomie | Minimum Effort ; 0-1 BFS ; Bellman-Ford papier |
-| Bonus | Floyd-Warshall ; Swim in Rising Water |
+- tracer Dijkstra
+- Shortest Path in Binary Matrix
+- Word Ladder
+- Network Delay Time
+- Cheapest Flights Within K Stops
+- Path with Minimum Effort
+- 0-1 BFS
+- Bellman-Ford papier
+- Floyd-Warshall
+- Swim in Rising Water
 
 ---
 

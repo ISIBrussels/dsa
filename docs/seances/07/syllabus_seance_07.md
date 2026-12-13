@@ -69,7 +69,7 @@ L'infixe d'un *BST* produit les clés **triées**.
 
 Conséquence : pour le $k$-ième plus petit, un infixe qui s'arrête à $k$ suffit ($O(h+k)$).
 
-## Exo immédiat ★ Validate BST
+## Exo immédiat : Validate BST
 
 **Contrat.** L'arbre satisfait-il la propriété *BST* stricte ? EPI 11.1.
 
@@ -80,7 +80,7 @@ Gauche : `(lo, u.val)` ; droite : `(u.val, hi)`.
 
 Alternative : infixe strictement croissant.
 
-## ★ Kth Smallest Element in a BST
+## Kth Smallest Element in a BST
 
 **Contrat.** $k$-ième plus petite valeur ($k$ 1-based).
 
@@ -167,18 +167,21 @@ En entretien, on décrit souvent le *BST* / *heap* même si la stdlib suffit en 
 
 ## Banque de séance
 
-| Rôle | Problème |
-| --- | --- |
-| Échauffement | recherche / insertion papier |
-| ★ | Validate BST ; Kth Smallest ; Construct from Pre/In |
-| Autonomie | Serialize ; Insert/Delete ; Sorted Array to BST ; rotations papier |
-| Bonus | Recover Binary Search Tree |
+- recherche / insertion papier
+- Validate BST
+- Kth Smallest
+- Construct from Pre/In
+- Serialize / Deserialize
+- Insert / Delete
+- Sorted Array to BST
+- rotations papier
+- Recover Binary Search Tree
 
-## Bonus : Recover Binary Search Tree
+## Recover Binary Search Tree
 
 Deux nœuds d'un *BST* ont été **échangés**. Les remettre en place.
 
-Infixe : détecter les deux inversions. Espace $O(1)$ possible (Morris), hors exigence si le temps manque.
+Infixe : détecter les deux inversions. Espace $O(1)$ possible (Morris).
 
 ## Conclusion
 

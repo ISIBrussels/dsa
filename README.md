@@ -4,8 +4,8 @@ Dépôt du cours **Algorithmique & Structure de Données** (DSA, Master 1 Info) 
 
 - **Durée totale** : 42 h
 - **Organisation** : 14 séances de 3 h
-- **Format** : concepts entrelacés avec des exercices, démo live coding, résolution collective (Python)
-- **Évaluation** : oral façon *coding interview* (25 min, question technique de code)
+- **Format** : concepts entrelacés avec des exercices, démo live coding, pratique individuelle (Python)
+- **Évaluation** : oral individuel façon *coding interview* (25 min, question technique de code)
 
 ## Accès rapide aux contenus
 
@@ -53,9 +53,9 @@ Dépôt du cours **Algorithmique & Structure de Données** (DSA, Master 1 Info) 
 
 - ~45–60 min : concepts, chacun suivi d'un court exercice
 - démo live coding intégrée au fil du cours
-- reste du temps : résolution live (échauffement, ★ collectifs, autonomie)
+- reste du temps : pratique individuelle sur la banque de séance
 
-Les énoncés de la banque de séance sont dans les slides (et donc dans le syllabus), et aussi sur une page `exercices_seance_NN.md` par séance (énoncés seuls, pour l'oral). Pas de quiz. Pas de corrigés sur ces pages.
+Les énoncés de la banque de séance sont dans les slides (et donc dans le syllabus), et aussi sur une page `exercices_seance_NN.md` par séance (énoncés seuls, liste unique, pour l'oral). Pas de quiz. Pas de corrigés sur ces pages. Tout le monde travaille toute la banque ; l'examen est individuel. S'entraider en séance est possible ; chacun code et présente seul.
 
 ## Structure du dépôt
 

@@ -1,6 +1,6 @@
 # Séance 5 — Exercices
 
-Banque d'énoncés de la séance (échauffement, ★, autonomie, bonus). Pour l'oral et la révision. Pas de corrigés.
+Banque d'énoncés de la séance. Pratique individuelle ; l'examen est individuel. Pas de corrigés.
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>
@@ -8,15 +8,11 @@ Banque d'énoncés de la séance (échauffement, ★, autonomie, bonus). Pour l'
   <a href="syllabus_seance_05.html">Syllabus</a>
 </nav>
 
-## Échauffement
-
 ### Insertion vs *quicksort* (petit jeu)
 
 Canning ch. 3 + 7 : tracer *insertion sort* et *quicksort* sur `[5, 2, 4, 1]`. Titres de chapitres seulement.
 
 Variante papier des slides : sur `[3, 1, 4, 1, 5]`, tableaux après chaque passe d'insertion, puis de sélection ; les deux `1` gardent-ils leur ordre ?
-
-## ★ Collectif
 
 ### Sort Colors
 
@@ -30,8 +26,6 @@ Liste d'intervalles `[start, end]`. Fusionner ceux qui se chevauchent. Lien S14.
 
 Piles `piles[i]` bananes, $h$ heures. Vitesse entière $k$ (bananes / heure, une pile à la fois). Plus petit $k$ pour finir en $\le h$ heures.
 
-## Autonomie
-
 ### Kth Largest Element (Quickselect)
 
 $k$-ième plus grand, sans trier entièrement. Goodrich ch. 12 (*Sorting and Selection*).
@@ -43,8 +37,6 @@ Tableau trié distinct, **tourné** un nombre inconnu de fois. Trouver `target`.
 ### EPI 10.1 *Compute the intersection of two sorted arrays*
 
 Intersection de deux tableaux déjà triés. Titre seulement. Si un tableau est beaucoup plus petit : variante par recherche du petit dans le grand.
-
-## Bonus
 
 ### Find Median of Two Sorted Arrays
 

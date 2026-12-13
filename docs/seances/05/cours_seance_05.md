@@ -20,7 +20,7 @@ footer: "[Accueil](../../index.html)"
 1. Tris quadratiques : insertion, sélection
 2. *Mergesort*, *quicksort*, partition
 3. Borne $\Omega(n\log n)$ ; tris linéaires ; Timsort
-4. ★ Sort Colors, Merge Intervals
+4. Sort Colors, Merge Intervals
 5. *Binary search on answer* ; Quickselect ; tableau tourné
 6. Banque de séance
 
@@ -59,7 +59,7 @@ Meilleur cas $O(n)$ si presque trié ; pire $O(n^2)$. Stable. Bon sur petites ta
 
 **Sélection.** À chaque tour, extraire le min du suffixe. Toujours $\Theta(n^2)$ comparaisons. Instable dans la version naïve.
 
-Warm-up Canning : tracer les deux sur `[5, 2, 4, 1]`.
+Canning : tracer les deux sur `[5, 2, 4, 1]`.
 
 ---
 
@@ -156,7 +156,7 @@ Ne pas réécrire un tri pour un exo sauf si l'énoncé le demande (Dutch flag, 
 
 ---
 
-## ★ Sort Colors (Dutch national flag)
+## Sort Colors (Dutch national flag)
 
 **Contrat.** Tableau de `0,1,2`. Trier **sur place**, un passage, $O(1)$ espace. EPI 2.1.
 
@@ -168,7 +168,7 @@ Trois indices : `low`, `mid`, `high`.
 
 ---
 
-## ★ Merge Intervals
+## Merge Intervals
 
 **Contrat.** Liste d'intervalles `[start, end]`. Fusionner ceux qui se chevauchent.
 
@@ -188,7 +188,7 @@ Coût typique : $O(n\log(\text{plage}))$.
 
 ---
 
-## Démo + ★ Koko Eating Bananas
+## Démo + Koko Eating Bananas
 
 **Contrat.** Piles `piles[i]` bananes, $h$ heures. Vitesse entière $k$ (bananes / heure, une pile à la fois). Plus petit $k$ pour finir en $\le h$ heures.
 
@@ -232,12 +232,15 @@ Si un tableau est beaucoup plus petit : *binary search* des éléments du petit 
 
 ## Banque de séance
 
-| Rôle | Problème |
-| --- | --- |
-| Échauffement | Canning insertion vs *quicksort* (petit jeu) |
-| ★ | Sort Colors ; Merge Intervals ; Koko Eating Bananas |
-| Autonomie | Quickselect ; Rotated Search ; EPI 10.1 |
-| Bonus | Find Median Sorted Arrays ; Meeting Rooms II (S14) |
+- Canning insertion vs *quicksort* (petit jeu)
+- Sort Colors
+- Merge Intervals
+- Koko Eating Bananas
+- Quickselect
+- Rotated Search
+- EPI 10.1
+- Find Median Sorted Arrays
+- Meeting Rooms II (S14)
 
 ---
 

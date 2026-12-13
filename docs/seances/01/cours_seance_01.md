@@ -186,18 +186,25 @@ Repères utiles :
 
 ---
 
+<!-- _class: compact -->
+
 ## Meilleur, moyen, pire cas
 
-Le même algorithme peut coûter différemment selon l'entrée.
+Même algorithme : le coût $T$ dépend de l'**entrée**, pas seulement de $n$.
 
-- **pire cas** : la situation la plus défavorable
-- **moyen** : sous un modèle « typique » d'entrées
-- **meilleur** : rarement le plus utile pour choisir un algo
+- **meilleur** : entrée la plus favorable
+- **pire** : entrée la plus défavorable (garantie)
+- **moyen** : coût attendu sous un modèle d'entrées (souvent cible au hasard)
 
-Exemple : chercher une valeur dans une liste non triée
+Recherche linéaire de `target` dans `a` (taille $n$) : parcourir jusqu'au hit, sinon jusqu'au bout.
 
-- meilleur : $O(1)$ (elle est en tête)
-- pire : $O(n)$
+| Cas | Entrée | Comparaisons | Notation |
+| --- | --- | --- | --- |
+| meilleur | `target` en tête | $1$ | $\Theta(1)$ |
+| moyen | présente, position uniforme | $\approx n/2$ | $\Theta(n)$ |
+| pire | absente, ou en fin | $n$ | $\Theta(n)$ |
+
+On retient $\Theta(n)$ : le meilleur cas $\Theta(1)$ ne suffit pas à choisir l'algo.
 
 ---
 
@@ -362,7 +369,7 @@ Autres :
 
 ---
 
-## Exo immédiat ★ Contains Duplicate
+## Exo immédiat : Contains Duplicate
 
 **Contrat.** Liste d'entiers `nums`. Renvoyer `True` s'il existe deux indices distincts avec la même valeur.
 
@@ -373,11 +380,9 @@ Autres :
 3. Version avec `set` : un seul parcours
 4. Coder 5–8 lignes, tester `[]`, `[1]`, tous uniques, un doublon en tête
 
-★ = correction collective possible si le groupe bloque.
-
 ---
 
-## Exo immédiat ★ Valid Anagram
+## Exo immédiat : Valid Anagram
 
 **Contrat.** Deux chaînes `s` et `t`. Renvoyer `True` si elles ont exactement les mêmes lettres, avec les mêmes multiplicités.
 
@@ -577,7 +582,7 @@ Bilan :
 
 ---
 
-## Exo immédiat ★ Two Sum (variantes)
+## Exo immédiat : Two Sum (variantes)
 
 Après la démo, refaire **Two Sum** sans regarder le code, puis :
 
@@ -587,24 +592,22 @@ Après la démo, refaire **Two Sum** sans regarder le code, puis :
 
 ---
 
-## Banque de séance (suite)
+## Banque de séance
 
-Travailler dans l'ordre. La liste n'est **pas** à finir en 2 h.
-
-| Rôle | Problème |
-| --- | --- |
-| Échauffement (déjà vu) | Contains Duplicate, Valid Anagram, Two Sum |
-| ★ collectif | Best Time to Buy and Sell Stock |
-| ★ collectif | Product of Array Except Self |
-| Autonomie | Group Anagrams |
-| Autonomie | Dürr 4.3 *Duplicates in a Range* |
-| Bonus | First Missing Positive (Hard) |
+- Contains Duplicate
+- Valid Anagram
+- Two Sum
+- Best Time to Buy and Sell Stock
+- Product of Array Except Self
+- Group Anagrams
+- Dürr 4.3 *Duplicates in a Range*
+- First Missing Positive
 
 Pour chacun : les 7 étapes **avant** de coder.
 
 ---
 
-## ★ Best Time to Buy and Sell Stock
+## Best Time to Buy and Sell Stock
 
 **Contrat.** `prices[i]` = prix au jour $i$. Un seul achat puis une seule vente **après**. Maximiser le profit (0 si impossible).
 
@@ -630,7 +633,7 @@ Cas limites : un zéro, deux zéros, négatifs.
 
 ---
 
-## Autonomie : Group Anagrams
+## Group Anagrams
 
 **Contrat.** Grouper les mots qui sont anagrammes les uns des autres. L'ordre des groupes n'importe pas.
 
@@ -640,7 +643,7 @@ Coût : $n$ mots de longueur $k$ ⇒ $O(nk)$ si compteurs, $O(nk\log k)$ si tri.
 
 ---
 
-## Autonomie : Dürr 4.3 *Duplicates in a Range*
+## Dürr 4.3 *Duplicates in a Range*
 
 Question type : dans une fenêtre de taille bornée (ou une plage de valeurs), détecter un doublon trop proche.
 
@@ -648,11 +651,10 @@ Relier au `set` d'une fenêtre glissante **avant** d'introduire le nom *sliding 
 
 ---
 
-## Bonus : First Missing Positive
+## First Missing Positive
 
 **Contrat.** Premier entier **strictement positif** absent d'un tableau non trié. Viser $O(n)$ temps et $O(1)$ espace **hors énoncé** (mutation autorisée selon le contrat).
 
-Hors correction collective. Utile comme variante d'oral plus tard.
 
 ---
 

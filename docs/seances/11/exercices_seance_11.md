@@ -1,14 +1,12 @@
 # Séance 11 — Exercices
 
-Banque d'énoncés de la séance (échauffement, ★, autonomie, bonus). Pour l'oral et la révision. Pas de corrigés.
+Banque d'énoncés de la séance. Pratique individuelle ; l'examen est individuel. Pas de corrigés.
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>
   <a href="cours_seance_11.html">Slides</a>
   <a href="syllabus_seance_11.html">Syllabus</a>
 </nav>
-
-## Échauffement
 
 ### Tracer Dijkstra (papier)
 
@@ -17,8 +15,6 @@ Sommets `A B C D`. Arêtes `A-B:1`, `A-C:4`, `B-C:2`, `B-D:6`, `C-D:3`. Source `
 ### Shortest Path in Binary Matrix
 
 Grille $n\times n$, `0` libre, `1` bloqué. Plus court chemin 8-connexe de $(0,0)$ à $(n-1,n-1)$, longueur en **cellules**. `-1` si impossible.
-
-## ★ Collectif
 
 ### Word Ladder
 
@@ -32,8 +28,6 @@ Graphe orienté pondéré, $n$ nœuds, source $k$. Temps pour que le signal atte
 
 Vols pondérés, source, dest, au plus $K$ escales ($K+1$ arêtes). Prix min, ou `-1`.
 
-## Autonomie
-
 ### Path With Minimum Effort
 
 Grille de hauteurs. Un chemin 4-connexe. L'**effort** = max des écarts absolus entre cases consécutives. Minimiser l'effort.
@@ -45,8 +39,6 @@ Graphe dont les poids sont dans $\{0,1\}$. Plus courts chemins depuis une source
 ### Bellman-Ford papier (Dürr 8.4)
 
 Petit graphe : une arête négative **sans** cycle négatif, puis un cycle négatif. Observer `dist` après chaque passe. Détection de cycle de poids négatif. Titre seulement.
-
-## Bonus
 
 ### Dürr 8.5 *Floyd–Warshall*
 

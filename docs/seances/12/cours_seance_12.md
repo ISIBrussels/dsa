@@ -63,7 +63,7 @@ Sur un graphe avec cycles, Dijkstra / BF (S11) gèrent mieux.
 2. **Récurrence** : comment combiner des états plus petits ?
 3. **Bases** : quels états sont connus sans calcul ?
 4. **Ordre** : dans quel ordre remplir pour que les dépendances soient prêtes ?
-5. (bonus) **Réponse** : quelle case (ou agrégat) est la sortie ?
+5. **Réponse** : quelle case (ou agrégat) est la sortie ?
 
 Si l'état est flou, le code le sera aussi.
 
@@ -101,7 +101,7 @@ Même complexité asymptotique si tous les états sont utiles.
 
 ---
 
-## Exo immédiat ★ Climbing Stairs
+## Exo immédiat : Climbing Stairs
 
 **Contrat.** $n$ marches, 1 ou 2 à la fois. Nombre de façons d'arriver en haut.
 
@@ -112,7 +112,7 @@ Puis **deux variables** seulement : espace $O(1)$.
 
 ---
 
-## ★ House Robber
+## House Robber
 
 **Contrat.** Maisons en ligne, valeurs `nums[i]`. Pas deux maisons **adjacentes**. Butin max.
 
@@ -124,7 +124,7 @@ Cible $O(n)$ temps, $O(1)$ espace.
 
 ---
 
-## Démo + ★ Coin Change
+## Démo + Coin Change
 
 **Contrat.** Pièces de valeurs données (illimitées), montant `amount`. Nombre **minimal** de pièces (`-1` si impossible). Dürr 11.2 *Making Change*.
 
@@ -200,16 +200,18 @@ Toujours **écrire** d'abord la version tableau, compresser ensuite.
 
 ## Banque de séance
 
-| Rôle | Problème |
-| --- | --- |
-| Échauffement | Climbing Stairs (après formalisation) |
-| ★ | Climbing Stairs ; House Robber ; Coin Change |
-| Autonomie | LIS ; Decode Ways ; Unique Paths ; Subset Sum |
-| Bonus | Partition Equal Subset Sum |
+- Climbing Stairs
+- House Robber
+- Coin Change
+- Longest Increasing Subsequence
+- Decode Ways
+- Unique Paths
+- Subset Sum
+- Partition Equal Subset Sum
 
 ---
 
-## Bonus : Partition Equal Subset Sum
+## Partition Equal Subset Sum
 
 Peut-on partitionner en deux sous-ensembles de même somme ?
 

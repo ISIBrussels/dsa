@@ -6,9 +6,9 @@ Public Master : **aucun quiz** dans ce dépôt.
 
 ## Flux de séance (strict)
 
-1. **Concept puis exo** — après chaque bloc de cours, un court exercice (★ = correction collective possible). La banque de séance (échauffement, ★, autonomie, bonus) vit **dans** `cours_seance_NN.md`.
-2. **Pages `exercices_seance_NN.md`** — banque d'énoncés pour l'oral / la révision : titre + contrat court (contraintes, I/O si déjà dans les slides). Pas de corrigé, pas de code solution, pas de parcours en 7 étapes, pas de quiz. Les slides gardent le flux concept → exo.
-3. **Structure type (3 h)** — ~45–60 min de concepts entrelacés avec la pratique ; démo live ; le reste en résolution live. Pas de bloc quiz.
+1. **Concept puis exo** — après chaque bloc de cours, un court exercice. La banque de séance vit **dans** `cours_seance_NN.md`, en une seule liste (pas de ★, collectif, autonomie, ni Bonus).
+2. **Pages `exercices_seance_NN.md`** — banque d'énoncés pour l'oral / la révision individuelle : titre + contrat court (contraintes, I/O si déjà dans les slides). Liste unique, tous les problèmes au même niveau. Pas de corrigé, pas de code solution, pas de parcours en 7 étapes, pas de quiz. Les slides gardent le flux concept → exo.
+3. **Structure type (3 h)** — ~45–60 min de concepts entrelacés avec la pratique ; démo live ; le reste en pratique individuelle. Pas de bloc quiz. L'examen est individuel ; s'entraider en séance est possible.
 
 ## Titres Pages (strict)
 

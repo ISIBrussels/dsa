@@ -92,13 +92,13 @@ x = heapq.heappop(h)      # plus petit
 
 `heapq.nlargest(k, a)` / `nsmallest` : utiles, mais savoir le faire avec un tas de taille $k$.
 
-## Warm-up : Last Stone Weight
+## Last Stone Weight
 
 **Contrat.** Pierres. Toujours frapper les deux plus lourdes. Si inégales, remettre la différence. Dernière pierre (ou 0) ?
 
 Max-heap via signes négatifs. $O(n\log n)$.
 
-## ★ Top K Frequent Elements
+## Top K Frequent Elements
 
 **Contrat.** Les $k$ valeurs les plus fréquentes (ordre libre).
 
@@ -108,7 +108,7 @@ Max-heap via signes négatifs. $O(n\log n)$.
 
 Signal : « top $k$ » ⇒ *heap* (ou *quickselect* S5).
 
-## ★ Merge K Sorted Lists
+## Merge K Sorted Lists
 
 **Contrat.** $k$ listes chaînées triées. Une liste triée fusionnée. EPI 7.1 *Merge sorted files*.
 
@@ -117,7 +117,7 @@ Tas de $k$ têtes `(valeur, index_liste, nœud)`.
 
 Temps $O(N\log k)$ pour $N$ nœuds au total. Espace $O(k)$.
 
-## ★ Kth Largest Element in a Stream
+## Kth Largest Element in a Stream
 
 **Contrat.** Flux d'entiers. Après chaque `add`, renvoyer le $k$-ième plus grand.
 
@@ -158,7 +158,7 @@ class TrieNode:
 
 Insert / search d'un mot de longueur $L$ : $O(L)$, **indépendant** du nombre de mots (alphabet fixé : $O(L)$ aussi en pire cas de *hash*).
 
-## ★ Implement Trie
+## Implement Trie
 
 **Contrat.** `insert(word)`, `search(word)`, `startsWith(prefix)`.
 
@@ -174,14 +174,17 @@ Coût : $O(|p| + \text{taille du sous-arbre visité})$.
 
 ## Banque de séance
 
-| Rôle | Problème |
-| --- | --- |
-| Échauffement | Last Stone Weight ; tracer un tas |
-| ★ | Top K Frequent ; Merge K Lists ; Kth in Stream |
-| Autonomie | Median stream ; Trie ; Task Scheduler |
-| Bonus | Word Search II (Trie + *backtracking*) |
+- Last Stone Weight
+- tracer un tas
+- Top K Frequent
+- Merge K Lists
+- Kth Largest in a Stream
+- Median stream
+- Trie
+- Task Scheduler
+- Word Search II (Trie + *backtracking*)
 
-## Bonus : Word Search II
+## Word Search II
 
 Grille de lettres, liste de mots. Trouver tous les mots formables en chemin 4-voisin, sans réutiliser une case dans un même mot.
 

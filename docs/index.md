@@ -5,13 +5,14 @@ Bienvenue. Ce site est destiné aux étudiants de l'activité d'apprentissage **
 Vous y trouverez l'ensemble des ressources pédagogiques du cours :
 
 - le cours sous deux formes : slides et syllabus (même contenu)
-- les exercices **dans les slides** : chaque concept est suivi d'un exo, puis d'une banque de séance (échauffement, ★ collectif, autonomie)
-- une page **Exercices** par séance : uniquement les énoncés de la banque, pour l'oral et la révision
+- les exercices **dans les slides** : chaque concept est suivi d'un exo, puis d'une banque de séance
+- une page **Exercices** par séance : uniquement les énoncés de la banque, pour l'oral et la révision individuelle
 
 <!-- sépare les deux listes (sinon Markdown les fusionne) -->
 
 - **Format** : 14 séances de 3 h (42 h)
-- **Structure type** : ~45–60 min de concepts entrelacés avec la pratique, démo live, puis résolution collective le reste du temps
+- **Structure type** : ~45–60 min de concepts entrelacés avec la pratique, démo live, puis pratique individuelle le reste du temps
+- **Examen** : oral individuel
 
 ## Tableau des séances
 

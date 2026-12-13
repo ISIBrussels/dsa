@@ -1,14 +1,12 @@
 # Séance 6 — Exercices
 
-Banque d'énoncés de la séance (échauffement, ★, autonomie, bonus). Pour l'oral et la révision. Pas de corrigés.
+Banque d'énoncés de la séance. Pratique individuelle ; l'examen est individuel. Pas de corrigés.
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>
   <a href="cours_seance_06.html">Slides</a>
   <a href="syllabus_seance_06.html">Syllabus</a>
 </nav>
-
-## Échauffement
 
 ### Lire un arbre
 
@@ -28,12 +26,6 @@ Donner : hauteur, feuilles, profondeur de `15`, liste des nœuds niveau par nive
 
 Nombre de nœuds sur le plus long chemin racine → feuille (souvent hauteur + 1 si racine seule = 1 : **lire l'énoncé**).
 
-## ★ Collectif
-
-### Maximum Depth of Binary Tree
-
-Même énoncé que l'échauffement (correction collective possible).
-
 ### Invert Binary Tree
 
 Pour chaque nœud, échanger `left` et `right`.
@@ -41,8 +33,6 @@ Pour chaque nœud, échanger `left` et `right`.
 ### Binary Tree Level Order Traversal
 
 Liste de listes : valeurs niveau par niveau, gauche → droite. EPI 5.2 *Compute binary tree nodes in order of increasing depth*. Variante : zigzag (inverser un niveau sur deux).
-
-## Autonomie
 
 ### Lowest Common Ancestor
 
@@ -59,8 +49,6 @@ Existe-t-il un chemin **racine → feuille** dont la somme vaut `target` ? Varia
 ### EPI 6.1 *Test if a binary tree is height-balanced*
 
 Pour tout nœud, les hauteurs gauche / droite diffèrent d'au plus 1. Titre seulement.
-
-## Bonus
 
 ### Serialize and Deserialize Binary Tree
 
