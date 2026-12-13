@@ -17,6 +17,17 @@ Bloc : Graphes
 
 ---
 
+## Plan
+
+1. Vocabulaire ; matrice vs liste d'adjacence
+2. Graphe implicite (grilles)
+3. *DFS* / *BFS* ; visités, cycles, composantes
+4. Démo Number of Islands
+5. Clone Graph, Rotting Oranges, grilles
+6. Mini-implémentation Dürr 6.3–6.5 ; banque
+
+---
+
 ## Objectifs de la séance
 
 - Graphes orientés / non orientés, pondérés
@@ -25,14 +36,6 @@ Bloc : Graphes
 - Composantes ; grilles comme graphes implicites
 
 Ancres : Goodrich §14.1–14.3, Canning ch. 14, Dürr ch. 6.
-
----
-
-## Structure de cette séance (3 h)
-
-- ~45–60 min : modèle / parcours, puis exo grille ou graphe
-- démo : Number of Islands
-- reste : résolution live
 
 ---
 

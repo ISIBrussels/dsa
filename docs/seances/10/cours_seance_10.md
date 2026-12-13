@@ -17,6 +17,17 @@ Bloc : Graphes
 
 ---
 
+## Plan
+
+1. DAG et *topological sort*
+2. Kahn et *DFS* post-ordre
+3. Course Schedule I / II
+4. Union-Find : `find`, compression, union par rang
+5. Composantes, Redundant Connection, Graph Valid Tree, Accounts Merge
+6. Alien Dictionary ; Kruskal (aperçu)
+
+---
+
 ## Objectifs de la séance
 
 - DAG et ordonnancement
@@ -24,14 +35,6 @@ Bloc : Graphes
 - Union-Find : compression de chemin, union par rang / taille
 
 Ancres : Dürr 6.7–6.8, Karumanchi ch. 8–9, Goodrich ch. 14.
-
----
-
-## Structure de cette séance (3 h)
-
-- ~45–60 min : topo puis UF, exo après chaque structure
-- démo : Course Schedule (cycle = pas de topo)
-- reste : résolution live
 
 ---
 

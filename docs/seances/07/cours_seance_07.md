@@ -17,6 +17,17 @@ Bloc : Arbres et *heaps*
 
 ---
 
+## Plan
+
+1. Propriété *BST* ; recherche, insertion, suppression
+2. Infixe et ordre trié
+3. Banque *BST* : Validate, Kth, reconstruction, serialize
+4. Dégénérescence et équilibrage
+5. Rotations ; AVL et rouge-noir (principe)
+6. Python : `bisect`, arbres ordonnés
+
+---
+
 ## Objectifs de la séance
 
 - Propriété *BST* ; recherche, insertion, suppression
@@ -26,15 +37,6 @@ Bloc : Arbres et *heaps*
 - Python pratique : `bisect`, `sortedcontainers`
 
 Ancres : Goodrich ch. 11, Canning ch. 8–10.
-
----
-
-## Structure de cette séance (3 h)
-
-- ~45–60 min : opération *BST*, puis exo
-- démo : Validate BST avec bornes
-- reste : résolution live
-- papier : une rotation AVL (Canning ch. 10), pas un code complet exigé
 
 ---
 

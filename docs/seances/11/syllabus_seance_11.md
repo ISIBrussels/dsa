@@ -5,6 +5,15 @@
   <a href="cours_seance_11.html">Slides</a>
 </nav>
 
+## Plan
+
+1. *BFS* comme plus court chemin non pondéré
+2. Relaxation et Dijkstra
+3. Preuve de correction (arêtes $\ge 0$)
+4. 0-1 *BFS*
+5. Bellman-Ford ; cycle négatif ; Cheapest Flights
+6. Banque de séance
+
 ## Objectifs de la séance
 
 - *BFS* : graphes non pondérés (ou poids 1)
@@ -14,12 +23,6 @@
 - Tableau d'usage
 
 Ancres : Goodrich ch. 14, Canning ch. 15, Dürr ch. 8.
-
-## Structure de cette séance (3 h)
-
-- ~45–60 min : un algo, puis exo
-- démo : Dijkstra sur un petit graphe + Network Delay Time
-- reste : résolution live
 
 ## Quel problème ?
 

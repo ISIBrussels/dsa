@@ -31,7 +31,7 @@ On introduit les termes **au fur et à mesure**.
 
 ---
 
-## Objectifs (en français simple)
+## Objectifs de la séance
 
 À la fin de la séance, vous pourrez :
 
@@ -40,16 +40,6 @@ On introduit les termes **au fur et à mesure**.
 - savoir ce que coûtent `append`, `pop(0)`, `x in list`
 - utiliser un `dict` / `set` pour éviter de tout recalculer
 - suivre une **démarche en 7 étapes** sur un exercice
-
----
-
-## Structure de cette séance (3 h)
-
-- ~45–60 min : concepts, chacun suivi d'un court exo
-- démo live *Two Sum* (du naïf au `dict`)
-- le reste du temps : résolution live (échauffement, ★ collectifs, autonomie)
-
-Les énoncés complets de la banque sont **dans ces slides**.
 
 ---
 

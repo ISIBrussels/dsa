@@ -17,6 +17,17 @@ Bloc : Paradigmes et synthèse
 
 ---
 
+## Plan
+
+1. Méthode d'entretien (rappel)
+2. Signaux → famille d'algorithmes
+3. Complexités à retenir
+4. Intervalles : fusion, *greedy*, *sweep line*
+5. *Bit manipulation* : XOR, masks
+6. Signaux conflictuels, Hard, révisions, mock oral
+
+---
+
 ## Objectifs de la séance
 
 - Grille « signaux de l'énoncé → famille d'algorithmes »
@@ -27,14 +38,6 @@ Bloc : Paradigmes et synthèse
 - Pièges d'oral / *coding interview*
 
 Ancres : Dürr ch. 5 et 14, EPI ch. 1, Karumanchi ch. 21, Canning ch. 16.
-
----
-
-## Structure de cette séance (3 h)
-
-- ~45–60 min : grille, intervalles, bits, chacun suivi d'un exo
-- démo : Insert Interval ; Single Number ; lecture d'un Hard
-- reste : résolution live Medium/Hard, mock oral en fin
 
 ---
 

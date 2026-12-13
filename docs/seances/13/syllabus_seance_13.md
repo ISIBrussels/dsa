@@ -5,6 +5,14 @@
   <a href="cours_seance_13.html">Slides</a>
 </nav>
 
+## Plan
+
+1. *DP* 2D : LCS, Edit Distance, Knapsack
+2. *Greedy* : choix local, contre-exemples, Jump Game
+3. *Backtracking* : cadre, élagage
+4. Subsets / Permutations, Combination Sum, N-Queens, Word Search
+5. Banque de séance
+
 ## Objectifs de la séance
 
 - *DP* 2D : grilles, alignement, sous-suites communes
@@ -12,12 +20,6 @@
 - *Backtracking* : espace d'états, élagage
 
 Ancres : Dürr ch. 3, 11, 15 ; Karumanchi ch. 17–19 ; EPI ch. 12–14.
-
-## Structure de cette séance (3 h)
-
-- ~45–60 min : un paradigme, puis exo
-- démo : Edit Distance (table 2D) ou N-Queens (arbre)
-- reste : ★ = 2 *DP* + 1 *backtracking* ou *greedy*
 
 ## *DP* 2D : pourquoi deux indices ?
 

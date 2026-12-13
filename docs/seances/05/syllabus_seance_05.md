@@ -5,6 +5,15 @@
   <a href="cours_seance_05.html">Slides</a>
 </nav>
 
+## Plan
+
+1. Tris quadratiques : insertion, sélection
+2. *Mergesort*, *quicksort*, partition
+3. Borne $\Omega(n\log n)$ ; tris linéaires ; Timsort
+4. ★ Sort Colors, Merge Intervals
+5. *Binary search on answer* ; Quickselect ; tableau tourné
+6. Banque de séance
+
 ## Objectifs de la séance
 
 - Tris quadratiques : insertion, sélection
@@ -15,12 +24,6 @@
 - *Binary search on answer*
 
 Ancre borne : Goodrich §12.4.1. Canning ch. 3 et 7.
-
-## Structure de cette séance (3 h)
-
-- ~45–60 min : un tri ou une recherche, puis exo
-- démo : partition de Lomuto / drapeau hollandais, ou *search on answer*
-- reste : résolution live
 
 ## Pourquoi trier ?
 

@@ -17,6 +17,17 @@ Bloc : Arbres et *heaps*
 
 ---
 
+## Plan
+
+1. Vocabulaire des *binary trees*
+2. *DFS* : préfixe, infixe, postfixe (récursif / itératif)
+3. *BFS* / *level order*
+4. Raisonnement ascendant vs descendant
+5. Banque : profondeur, invert, LCA, diamètre, Path Sum
+6. Height-balanced (EPI 6.1)
+
+---
+
 ## Objectifs de la séance
 
 - Vocabulaire : arité, profondeur, hauteur, complet, équilibré
@@ -25,14 +36,6 @@ Bloc : Arbres et *heaps*
 - Récursion : retour ascendant vs accumulation descendante
 
 Ancres : Goodrich ch. 8, Canning ch. 8, Karumanchi ch. 6.
-
----
-
-## Structure de cette séance (3 h)
-
-- ~45–60 min : vocabulaire / parcours, puis exo arbre
-- démo : profondeur max + *level order*
-- reste : résolution live
 
 ---
 

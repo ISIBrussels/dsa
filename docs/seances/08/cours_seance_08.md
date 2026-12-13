@@ -17,6 +17,17 @@ Bloc : Arbres et *heaps*
 
 ---
 
+## Plan
+
+1. *Priority queue* et tas binaire
+2. Tableau compact ; sift-up / sift-down ; `heapify`
+3. `heapq` ; Top K, Merge K Lists, stream
+4. Deux *heaps* : médiane en flux
+5. Trie : insertion, recherche, autocomplétion
+6. Banque de séance
+
+---
+
 ## Objectifs de la séance
 
 - Tas binaire : propriété, tableau compact
@@ -25,14 +36,6 @@ Bloc : Arbres et *heaps*
 - Trie : coût par mot, autocomplétion
 
 Ancres : Goodrich ch. 9, Canning ch. 13, Karumanchi ch. 7, Dürr ch. 2.
-
----
-
-## Structure de cette séance (3 h)
-
-- ~45–60 min : *heap* puis Trie, exo après chaque outil
-- démo : Top K avec `heapq`
-- reste : résolution live
 
 ---
 

@@ -17,6 +17,16 @@ Bloc : Structures linéaires et patterns
 
 ---
 
+## Plan
+
+1. *Subarray* vs *subsequence* ; signaux de l'énoncé
+2. *Two pointers* (tableau trié)
+3. *Sliding window* : taille fixe vs variable
+4. *Prefix sums* et *hash* des préfixes
+5. Démo *3Sum*, puis banque de séance
+
+---
+
 ## Objectifs de la séance
 
 - Lire les **signaux** : tableau trié, sous-tableau **contigu**, somme de plage
@@ -25,16 +35,6 @@ Bloc : Structures linéaires et patterns
 - Sommes préfixes et *hash* des préfixes déjà vus
 
 Ancres : EPI ch. 14 (*Greedy Algorithms and Invariants*), Dürr ch. 4 (*Arrays*).
-
----
-
-## Structure de cette séance (3 h)
-
-- ~45–60 min : un pattern, puis un exo tout de suite
-- démo : *3Sum* (tri + two pointers) ou fenêtre variable
-- reste : résolution live, ★ collectifs, autonomie
-
-On nomme enfin les patterns différés en S1.
 
 ---
 

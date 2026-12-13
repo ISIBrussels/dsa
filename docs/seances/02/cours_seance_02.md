@@ -17,6 +17,17 @@ Bloc : Fondations
 
 ---
 
+## Plan
+
+1. Récursion : cas de base, pile d'appels, limite Python
+2. Mémoïsation (`lru_cache`) ; démo Fibonacci
+3. *Divide and conquer* et théorème maître
+4. Recherche binaire : contrat, code, invariant
+5. Introduction au *backtracking*
+6. Banque de séance
+
+---
+
 ## Objectifs de la séance
 
 - Pile d'appels, condition d'arrêt, limites de récursion (`sys.setrecursionlimit`)
@@ -25,15 +36,7 @@ Bloc : Fondations
 - Recherche binaire : invariant, terminaison, correction
 - Introduction au *backtracking*
 
----
-
-## Structure de cette séance (3 h)
-
-- ~45–60 min : concepts, chacun suivi d'un court exo
-- démo : Fibonacci naïf → mémoïsé, puis *binary search* avec invariant
-- reste du temps : résolution live (échauffement, ★, autonomie)
-
-Méthode d'entretien (7 étapes) sur chaque exo. Ancres : Goodrich ch. 4, Karumanchi ch. 2.
+Ancres : Goodrich ch. 4, Karumanchi ch. 2.
 
 ---
 

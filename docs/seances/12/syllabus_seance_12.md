@@ -5,6 +5,15 @@
   <a href="cours_seance_12.html">Slides</a>
 </nav>
 
+## Plan
+
+1. Quand penser *DP* : sous-structure, chevauchement
+2. État, récurrence, bases, ordre d'évaluation
+3. *Top-down* vs *bottom-up*
+4. Climbing Stairs, House Robber, Coin Change
+5. LIS, Decode Ways, Unique Paths, Subset Sum
+6. Compression *rolling* ; banque
+
 ## Objectifs de la séance
 
 - Sous-structure optimale + sous-problèmes **chevauchants**
@@ -13,12 +22,6 @@
 - Compression spatiale (*rolling*) en *DP* 1D
 
 Ancres : Dürr ch. 3 et 11, Karumanchi ch. 19. Lien S2 : Fibonacci mémoïsé.
-
-## Structure de cette séance (3 h)
-
-- ~45–60 min : formaliser l'état, puis exo *DP* tout de suite
-- démo : Coin Change (mémo puis tableau)
-- reste : résolution live
 
 ## Quand penser *DP* ?
 

@@ -17,6 +17,17 @@ Bloc : Structures linéaires et patterns
 
 ---
 
+## Plan
+
+1. *Linked list* : nœud, sentinelle, liste double
+2. Démo + ★ Reverse Linked List
+3. Cycle : Floyd (tortue / lièvre)
+4. *Stack* et *queue* (`deque`)
+5. *Monotonic stack*
+6. Banque de séance
+
+---
+
 ## Objectifs de la séance
 
 - Listes simplement / doublement chaînées, sentinelle
@@ -25,14 +36,6 @@ Bloc : Structures linéaires et patterns
 - *Monotonic stack* : maintenir un ordre utile
 
 Ancres : Goodrich ch. 6–7, Canning ch. 4–5, Karumanchi ch. 3–5.
-
----
-
-## Structure de cette séance (3 h)
-
-- ~45–60 min : structure, puis exo pointeurs ou *stack*
-- démo : *Reverse Linked List* au tableau (dessin des flèches)
-- reste : résolution live
 
 ---
 
