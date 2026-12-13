@@ -18,7 +18,7 @@
   --color-row-alt: #f5f5f5;
   /* Chrome UI — tailles FIXES (base Marp 29px). Ne jamais hériter de section.compact. */
   --chrome-header: 15.95px; /* 0.55em × 29px — 2 labels header */
-  /* Quiz / Exercices = même cadre que footer « Retour à l'accueil » */
+  /* Bouton Syllabus (slide titre) = même cadre que footer accueil */
   --chrome-nav-btn: 15.95px;
   --chrome-paginate: 29px; /* numéro de slide */
 }
@@ -58,7 +58,7 @@ a {
   color: var(--color-primary);
 }
 
-/* Liens de navigation dans le contenu (Quiz / Exercices) = footer Retour */
+/* Liens de navigation dans le contenu (Syllabus) = footer Retour */
 section > p > a:not([href^="mailto:"]) {
   display: inline-block;
   margin: 0.15rem 0.35rem 0.15rem 0;

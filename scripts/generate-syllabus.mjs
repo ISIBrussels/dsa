@@ -51,14 +51,10 @@ function buildSyllabus({ num, theme, body }) {
   const n = Number(num);
   const pad = String(num).padStart(2, "0");
   const slidesHref = `cours_seance_${pad}.html`;
-  const quizHref = `quiz_seance_${pad}.html`;
-  const exoHref = `exercices_seance_${pad}.html`;
 
   const nav = `<nav class="page-nav">
   <a href="../../index.html">Accueil</a>
   <a href="${slidesHref}">Slides</a>
-  <a href="${quizHref}">Quiz</a>
-  <a href="${exoHref}">Exercices</a>
 </nav>`;
 
   // Corps slides : séparateurs Marp `---` ; drop la 1ʳᵉ slide (titre + boutons)
