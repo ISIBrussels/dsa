@@ -11,8 +11,6 @@ footer: "[Accueil](../../index.html)"
 
 *BST* et équilibrage
 
-Bloc : Arbres et *heaps*
-
 [Syllabus](syllabus_seance_07.html)
 
 ---

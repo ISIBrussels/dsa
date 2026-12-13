@@ -11,8 +11,6 @@ footer: "[Accueil](../../index.html)"
 
 *Sorting* et recherche avancée
 
-Bloc : Structures linéaires et patterns
-
 [Syllabus](syllabus_seance_05.html)
 
 ---

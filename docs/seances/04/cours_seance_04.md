@@ -11,8 +11,6 @@ footer: "[Accueil](../../index.html)"
 
 *Linked lists*, *stacks*, *queues*
 
-Bloc : Structures linéaires et patterns
-
 [Syllabus](syllabus_seance_04.html)
 
 ---

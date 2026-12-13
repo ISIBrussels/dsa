@@ -11,8 +11,6 @@ footer: "[Accueil](../../index.html)"
 
 Complexité, tableaux et *hash*
 
-Bloc : Fondations
-
 [Syllabus](syllabus_seance_01.html)
 
 ---

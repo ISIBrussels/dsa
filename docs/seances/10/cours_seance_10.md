@@ -11,8 +11,6 @@ footer: "[Accueil](../../index.html)"
 
 *Topological sort* et Union-Find
 
-Bloc : Graphes
-
 [Syllabus](syllabus_seance_10.html)
 
 ---

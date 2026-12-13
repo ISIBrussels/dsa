@@ -11,8 +11,6 @@ footer: "[Accueil](../../index.html)"
 
 *Dynamic programming* (1/2)
 
-Bloc : Paradigmes et synthèse
-
 [Syllabus](syllabus_seance_12.html)
 
 ---

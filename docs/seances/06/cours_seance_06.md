@@ -11,8 +11,6 @@ footer: "[Accueil](../../index.html)"
 
 *Binary trees* et parcours
 
-Bloc : Arbres et *heaps*
-
 [Syllabus](syllabus_seance_06.html)
 
 ---

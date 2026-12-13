@@ -11,8 +11,6 @@ footer: "[Accueil](../../index.html)"
 
 *Heaps*, *priority queues*, Tries
 
-Bloc : Arbres et *heaps*
-
 [Syllabus](syllabus_seance_08.html)
 
 ---

@@ -11,8 +11,6 @@ footer: "[Accueil](../../index.html)"
 
 *Dynamic programming* (2/2), *greedy*, backtracking
 
-Bloc : Paradigmes et synthèse
-
 [Syllabus](syllabus_seance_13.html)
 
 ---

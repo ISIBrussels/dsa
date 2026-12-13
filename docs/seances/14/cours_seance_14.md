@@ -11,8 +11,6 @@ footer: "[Accueil](../../index.html)"
 
 Synthèse : signaux de pattern, intervalles, *bit manipulation*
 
-Bloc : Paradigmes et synthèse
-
 [Syllabus](syllabus_seance_14.html)
 
 ---

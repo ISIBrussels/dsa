@@ -11,8 +11,6 @@ footer: "[Accueil](../../index.html)"
 
 *Two pointers*, *sliding window*, *prefix sums*
 
-Bloc : Structures linéaires et patterns
-
 [Syllabus](syllabus_seance_03.html)
 
 ---

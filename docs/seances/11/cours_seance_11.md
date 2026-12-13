@@ -11,8 +11,6 @@ footer: "[Accueil](../../index.html)"
 
 *Shortest paths*
 
-Bloc : Graphes
-
 [Syllabus](syllabus_seance_11.html)
 
 ---

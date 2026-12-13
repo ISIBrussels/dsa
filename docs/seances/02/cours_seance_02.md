@@ -11,8 +11,6 @@ footer: "[Accueil](../../index.html)"
 
 Récursivité et *divide and conquer*
 
-Bloc : Fondations
-
 [Syllabus](syllabus_seance_02.html)
 
 ---
